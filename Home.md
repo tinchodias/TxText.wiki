@@ -8,3 +8,5 @@ Metacello new
 	repository: 'github://tinchodias/TxText:master/src';
 	load
 ```
+
+For an unknown reason, keymapping doesn't work until I evaluate this sentence: `KMPragmaKeymapBuilder uniqueInstance reset`.
